@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farm Details - Green Valley Farm</title>
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/farm-details.css" />  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="http://127.0.0.1:8000/images/favicon3.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ✅ NAVBAR -->
+  <div id="main-content">
+    <nav class="navbar">
+      <a href="/" class="logo-link">
+        <div class="logo">
+          <img src="http://127.0.0.1:8000/images/navbar-logo2.png" alt="Goat Logo" class="navbar-logo" />
+          <span class="site-name">GTS-Website</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#">Logout</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="background-card">
+    <!-- ✅ Back Button -->
+    <div class="back-button-container">
+  <!-- Back button (left) -->
+  <a href="http://127.0.0.1:8000/farms" class="back-button">
+    <img src="http://127.0.0.1:8000/icons/back-icon.png" alt="Back">
+  </a>
+
+  <!-- View Goat List button (right) -->
+  <a href="http://127.0.0.1:8000/goats/list?from=farm.details" class="btn-action">
+    View Goat List
+  </a>
+</div>
+
+
+    <!-- ✅ FARM HEADER -->
+    <section class="farm-header">
+      <div class="farm-image">
+        <img src="http://127.0.0.1:8000/images/sample-pic.jpg" 
+            alt="Green Valley Farm" 
+            class="farm-banner" />
+      </div>
+      <div class="farm-info">
+        <h1 class="detail-label">Green Valley Farm</h1>
+        <p><span class="detail-label">Location:</span> <span class="detail-value">Barangay San Isidro, Cebu City</span></p>
+        <p><span class="detail-label">Farm Owner:</span> <span class="detail-value">Juan Dela Cruz</span></p>
+        <p><span class="detail-label">Contact Number:</span> <span class="detail-value">+63 912 345 6789</span></p>
+      </div>
+
+      <!-- ✅ BUTTON BELOW FARM INFO -->
+    </section>
+
+    <!-- ✅ FARM STATS -->
+    <section class="farm-stats">
+      <div class="stat-box">
+        <i class="fas fa-user"></i>
+        <h2>4</h2>
+        <p>Herders</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-goat"></i>
+        <h2>13</h2>
+        <p>Goats</p>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-map"></i>
+        <h2>N/A Hectares</h2>
+        <p>Farm Area</p>
+      </div>
+    </section>
+
+    <!-- ✅ Herders LIST -->
+    <section class="farmers-list">
+      <h2>Herders in this Farm</h2>
+      <div class="farmers-grid">
+                  <div class="farmer-card">
+            <img src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Herder-images/herder_profiles/1759672374_herder_H004.png" 
+                alt="Testing Herder" />
+            <h3>Testing Herder</h3>
+            <p><b>Contact:</b> 09123456789</p>
+            <p><b>Barangay:</b> East Valencia</p>
+            <p><b>Goats:</b>2</p>
+            <a href="http://127.0.0.1:8000/herders/4" class="btn">View Details</a>
+          </div>
+                  <div class="farmer-card">
+            <img src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Herder-images/herder_profiles/1759677950_herder_H005.jpg" 
+                alt="Update FARMER" />
+            <h3>Update FARMER</h3>
+            <p><b>Contact:</b> 0947428323</p>
+            <p><b>Barangay:</b> Valencia</p>
+            <p><b>Goats:</b>6</p>
+            <a href="http://127.0.0.1:8000/herders/5" class="btn">View Details</a>
+          </div>
+                  <div class="farmer-card">
+            <img src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Herder-images/herder_profiles/1759755821_herder_H001.png" 
+                alt="Juan Dela Cruz" />
+            <h3>Juan Dela Cruz</h3>
+            <p><b>Contact:</b> +63 912 345 6789</p>
+            <p><b>Barangay:</b> San Isidro</p>
+            <p><b>Goats:</b>4</p>
+            <a href="http://127.0.0.1:8000/herders/1" class="btn">View Details</a>
+          </div>
+                  <div class="farmer-card">
+            <img src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Herder-images/herder_profiles/default.jpg" 
+                alt="Maria Santos" />
+            <h3>Maria Santos</h3>
+            <p><b>Contact:</b> +63 923 456 7890</p>
+            <p><b>Barangay:</b> Busay</p>
+            <p><b>Goats:</b>3</p>
+            <a href="http://127.0.0.1:8000/herders/2" class="btn">View Details</a>
+          </div>
+              </div>
+    </section>
+  </div>
+
+</body>
+</html>

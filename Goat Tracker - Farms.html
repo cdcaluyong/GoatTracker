@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goat Tracker - Farms</title>
+  <link rel="icon" href="http://127.0.0.1:8000/images/favicon3.png" type="image/x-icon">
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/farms.css" /><script type="module" src="http://[::1]:5173/resources/js/app.js"></script></head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <div id="main-content">
+    <nav class="navbar">
+      <a href="/" class="logo-link">
+  <div class="logo">
+    <img src="http://127.0.0.1:8000/images/navbar-logo2.png" alt="Goat Logo" class="navbar-logo" />
+    <span class="site-name">GTS-Website</span>
+  </div>
+</a>
+      <div class="nav-links">
+        <a href="#">Logout</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ✅ Farms Section -->
+  <main class="main-content">
+    <div class="farms-container">
+      <h2 class="section-title">Select a Farm</h2>
+      <div class="farms-grid">
+                  <div class="farm-card" onclick="window.location='http://127.0.0.1:8000/farms/1'">
+            <div class="farm-img-wrapper">
+              <img src="http://127.0.0.1:8000/images/sample-pic.jpg" alt="Green Valley Farm">
+            </div>
+            <div class="farm-info">
+              <h3 class="farm-name">Green Valley Farm</h3>
+              <p class="farm-detail">📍 Barangay San Isidro, Cebu City</p>
+              <p class="farm-detail">🐐 13 Goats</p>
+              <p class="farm-detail">👨‍🌾 4 Goat Herders</p>
+            </div>
+          </div>
+                  <div class="farm-card" onclick="window.location='http://127.0.0.1:8000/farms/2'">
+            <div class="farm-img-wrapper">
+              <img src="http://127.0.0.1:8000/images/sample-pic.jpg" alt="Mountain View Ranch">
+            </div>
+            <div class="farm-info">
+              <h3 class="farm-name">Mountain View Ranch</h3>
+              <p class="farm-detail">📍 Barangay Busay, Cebu City</p>
+              <p class="farm-detail">🐐 0 Goats</p>
+              <p class="farm-detail">👨‍🌾 0 Goat Herders</p>
+            </div>
+          </div>
+                  <div class="farm-card" onclick="window.location='http://127.0.0.1:8000/farms/3'">
+            <div class="farm-img-wrapper">
+              <img src="http://127.0.0.1:8000/images/sample-pic.jpg" alt="Sunrise Goat Farm">
+            </div>
+            <div class="farm-info">
+              <h3 class="farm-name">Sunrise Goat Farm</h3>
+              <p class="farm-detail">📍 Barangay Talamban, Cebu City</p>
+              <p class="farm-detail">🐐 0 Goats</p>
+              <p class="farm-detail">👨‍🌾 0 Goat Herders</p>
+            </div>
+          </div>
+              </div>
+    </div>
+  </main>
+
+</body>
+</html>

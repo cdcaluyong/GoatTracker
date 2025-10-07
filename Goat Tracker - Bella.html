@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goat Tracker - Bella</title>
+  <link rel="icon" href="http://127.0.0.1:8000/images/favicon3.png" type="image/x-icon">
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/goat-data.css" /><script type="module" src="http://[::1]:5173/resources/js/goat-data.js"></script>  <style>
+    .parent-link {
+      color: #3490dc;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    .parent-link:hover {
+      color: #2779bd;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="main-content">
+    <nav class="navbar">
+      <a href="/" class="logo-link">
+        <div class="logo">
+          <img src="http://127.0.0.1:8000/images/navbar-logo2.png" alt="Goat Logo" class="navbar-logo" />
+          <span class="site-name">GTS-Website</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#">Logout</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="navbar-gap"></div>
+
+  <div class="main-content">
+    <div class="dashboard-card">
+      
+      <!-- Back Button -->
+      <div class="back-button-container">
+        <button class="back-button" onclick="history.back()">
+          <img src="http://127.0.0.1:8000/icons/back-icon.png" alt="Back">
+        </button>
+      </div>
+
+      <!-- Dropdown to select different goats -->
+      <label for="goatDropdown">Select Goat:</label>
+      <select id="goatDropdown" onchange="changeGoat(this.value)">
+                        <option value="GT002" >
+                  Max (GT002)
+              </option>
+                        <option value="GT009" >
+                  Hazel (GT009)
+              </option>
+                        <option value="GT005" >
+                  Daisy (GT005)
+              </option>
+                        <option value="GT003" >
+                  Luna (GT003)
+              </option>
+                        <option value="GT004" >
+                  Rocky (GT004)
+              </option>
+                        <option value="GT006" >
+                  Thunder (GT006)
+              </option>
+                        <option value="GT007" >
+                  Lily (GT007)
+              </option>
+                        <option value="GT010" >
+                  Bruno (GT010)
+              </option>
+                        <option value="GT008" >
+                  Zeus (GT008)
+              </option>
+                        <option value="GT011" >
+                  TestingGoat (GT011)
+              </option>
+                        <option value="1111" >
+                  TEst (1111)
+              </option>
+                        <option value="g111" >
+                  CYRUS (g111)
+              </option>
+                        <option value="GT001" selected>
+                  Bella (GT001)
+              </option>
+                </select>
+
+      <div class="top-section">
+        <div class="goat-picture">
+          <img id="goatPhoto" src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Goat-Images/bela.jpg" alt="Goat Profile Picture"/>
+        </div>
+
+        <div class="goat-info">
+          <p><strong>Name:</strong> <span id="goatName">Bella</span></p>
+          <p><strong>Breed:</strong> <span id="goatBreed">Saanen</span></p>
+          <p><strong>Gender:</strong> <span id="goatGender">Female</span></p>
+          <p><strong>Age:</strong> <span id="goatAge">3</span></p>
+          <p><strong>Date Registered:</strong> <span id="goatDateRegistered">2021-04-01</span></p>
+          <p><strong>Health Notes:</strong> <span id="goatHealthNotes">Healthy, regular checkups</span></p>
+          
+          <p>
+  <strong>Lineage:</strong>
+  <span id="goatLineage">
+    Mother:
+          <a href="http://127.0.0.1:8000/goats/GT004" class="parent-link">
+        Rocky (GT004)
+      </a>
+        |
+    Father:
+          <a href="http://127.0.0.1:8000/goats/GT007" class="parent-link">
+        Lily (GT007)
+      </a>
+      </span>
+</p>
+
+        </div>
+      </div>
+     
+
+      <!-- Graphs grid -->
+      <div class="graphs-grid">
+        <div class="graph-card"><canvas id="weightChart"></canvas></div>
+        <div class="graph-card"><canvas id="heightChart"></canvas></div>
+        <div class="graph-card"><canvas id="vaccineChart"></canvas></div>
+        <div class="graph-card"><canvas id="milkChart"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pass goat data to JavaScript -->
+  <script>
+    // Initial goat data
+    window.currentGoatData = {"id":1,"name":"Bella","tagId":"GT001","breed":"Saanen","gender":"female","dateOfBirth":"2021-03-15","age":3,"height":75.5,"weight":65,"milkYield":3.5,"isLactating":true,"isPregnant":false,"vaccineGiven":"Rabies, Tetanus","healthNotes":"Healthy, regular checkups","photoPath":"https:\/\/hxsgwpfpnuaiibjigwzz.supabase.co\/storage\/v1\/object\/public\/Goat-Images\/bela.jpg","farmId":"F001","herderId":"H001","dateRegistered":"2021-04-01","createdAt":"2025-10-02T05:40:00.063272","lastEdited":"2025-10-02T05:40:00.063272","motherId":"GT004","fatherId":"GT007"};
+    
+    // Function to change goat when dropdown changes
+    function changeGoat(tagId) {
+      window.location.href = '/goats/' + tagId;
+    }
+  </script>
+
+</body>
+</html>

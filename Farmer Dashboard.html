@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farmer Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="http://127.0.0.1:8000/images/favicon3.png" type="image/x-icon">
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/herder-details.css" />  <script src="http://127.0.0.1:8000/js/goat.js"></script>
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><script type="module" src="http://[::1]:5173/resources/js/herder-chart.js"></script></head>
+<body>
+
+  <!-- ✅ NAVBAR -->
+  <div id="main-content">
+    <nav class="navbar">  
+      <a href="/" class="logo-link">
+  <div class="logo">
+    <img src="http://127.0.0.1:8000/images/navbar-logo2.png" alt="Goat Logo" class="navbar-logo" />
+    <span class="site-name">GTS-Website</span>
+  </div>
+</a>
+      <div class="nav-links">
+        <a href="#">Logout</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ✅ GAP BETWEEN NAVBAR AND CONTENT -->
+  <div class="navbar-gap"></div>
+
+  <!-- ✅ MAIN CONTENT WRAPPER -->
+  <div class="main-content">
+    <div class="dashboard-card">
+
+      <!-- Back Button with Icon Only -->
+      <div class="back-button-container">
+   <a href="javascript:history.back()" class="back-button">
+        <img src="http://127.0.0.1:8000/icons/back-icon.png" alt="Back">
+    </a>
+
+    <a href="http://127.0.0.1:8000/goats/list?from=herder.details" class="btn-action">
+      View Goat list
+</a>
+</div>
+
+
+
+      <!-- ✅ PROFILE SECTION -->
+      <div class="profile-section">
+        <div class="profile-image">
+          <img id="farmerImage" src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/public/Herder-images/herder_profiles/default.jpg" alt="Profile"/>
+        </div>
+        <div class="profile-details">
+          <div class="detail-row">
+            <span class="detail-label">Name:</span>
+            <span class="detail-value" id="farmerName">Maria Santos</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Contact:</span>
+            <span class="detail-value" id="farmerContact">+63 923 456 7890</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Barangay:</span>
+            <span class="detail-value" id="farmerBarangay">Busay</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Goats Owned:</span>
+            <span class="detail-value" id="farmerGoats">3</span>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div class="charts-section">
+        <div class="chart-card">
+          <h3 class="chart-title">Milk Yield (Weekly)</h3>
+          <div class="chart-wrapper" style="width: 100%; overflow-x: auto;">
+            <canvas id="milkChart" 
+              data-labels='["Sep 08","Sep 09","Sep 10","Sep 11","Sep 12","Sep 13","Sep 14"]' 
+              data-values='[2.8,2.8,2.8,2.8,2.8,2.8,2.8]' 
+              data-full-labels='["Sep 08","Sep 09","Sep 10","Sep 11","Sep 12","Sep 13","Sep 14","Sep 15","Sep 16","Sep 17","Sep 18","Sep 19","Sep 20","Sep 21","Sep 22","Sep 23","Sep 24","Sep 25","Sep 26","Sep 27","Sep 28","Sep 29","Sep 30","Oct 01","Oct 02","Oct 03","Oct 04","Oct 05","Oct 06","Oct 07"]' 
+              data-full-values='[2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8,2.8]'>
+            </canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3 class="chart-title">Goat Count (Weekly)</h3>
+          <div class="chart-wrapper" style="width: 100%; overflow-x: auto;">
+            <canvas id="goatLineChart" 
+              data-labels='["Oct 01","Oct 02","Oct 03","Oct 04","Oct 05","Oct 06","Oct 07"]' 
+              data-values='[3,3,3,3,3,3,3]'>
+            </canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

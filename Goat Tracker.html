@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Goat Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="csrf-token" content="qDkP9v9dmFPRmNSAcGFG3n7jR3oJdGTKdrzb7RPr">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fasthand&display=swap" rel="stylesheet">
+  <link rel="icon" href="http://127.0.0.1:8000/images/favicon3.png" type="image/x-icon">
+
+  <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/dashboard.css" /><script type="module" src="http://[::1]:5173/resources/js/app.js"></script></head>
+<body>
+  <div id="main-content">
+    <nav class="navbar">
+      <a href="/" class="logo-link">
+        <div class="logo">
+          <img src="http://127.0.0.1:8000/images/navbar-logo2.png" alt="Goat Logo" class="navbar-logo" />
+          <span class="site-name">GTS-Website</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#">Logout</a>
+      </div>
+    </nav>
+
+    <!-- TOP BANNER --> 
+    <div class="top-section-banner">
+      <div class="banner-text">
+        <h1>GOAT<br>TRACKING<br>SYSTEM</h1>
+        <p class="subtitle">Recognizing outstanding milk performance</p>
+      </div>
+
+      <!-- TOP PRODUCER GOAT CONTAINER -->
+      <div class="top-producer-card">
+        <div class="top-producer-image-container">
+          <img src="https://hxsgwpfpnuaiibjigwzz.supabase.co/storage/v1/object/sign/Goat%20Images/goat1.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kYWEzYTRmMC05YjJkLTQ1NjktYjNjOS1kMWU3ZGYxNWZkNjMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJHb2F0IEltYWdlcy9nb2F0MS5qcGciLCJpYXQiOjE3NTk0ODkwMTEsImV4cCI6MTkxNzE2OTAxMX0.i9lK539iZKWe-BK5VVS44NNOVX0vXvFcXZiUGtZtiDQ" alt="Top Producer Goat" />
+        </div>
+        <div class="goat-info-card">
+          <h3>TOP PRODUCER GOAT</h3>
+          
+          <div class="details-container">
+            <div class="details-labels">
+              <div class="label">NAME:</div>
+              <div class="label">GOAT ID:</div>
+              <div class="label">MILK PRODUCE:</div>
+            </div>
+                
+              <div class="details-values">
+                <div class="value">Daisy</div>
+                <div class="value">GT005</div>
+                <div class="value">4.2 Liters/Day</div>
+              </div>
+                      </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="about-us">
+      <div class="about-us-content">
+        <!-- STATS CARDS LEFT -->
+        <div class="stats-cards">
+          <div class="card">
+            <p>Total Goats</p>
+            <h2 id="totalGoats">13</h2>
+          </div>
+          <div class="card">
+            <p>Total Herders</p>
+            <h2 id="totalHerders">4</h2>
+          </div>
+          <div class="card">
+            <p>Breeds Available</p>
+            <h2 id="breedsAvailable">9</h2>
+          </div>
+        </div>
+
+        <!-- ABOUT TEXT RIGHT -->
+        <div class="about-text">
+          <h2>What is GTS?</h2>
+          <p>
+           The Goat Tracking System (GTS) is a smart RFID-based tool that helps small goat herders in Zamboanguita, Negros Oriental manage their farms better. It makes record keeping, health checks, and breeding easier by storing goat data digitally, even without internet. With GTS, farmers can track their goats more accurately, reduce losses, and improve productivity, leading to more sustainable and profitable farming.<br>
+           <br>Beyond daily management, GTS empowers herders with data driven insights that support better decision-making. By improving efficiency and farm profitability, it also contributes to sustainable agricultural growth in line with the Department of Science and Technology's (DOST) goals.
+          </p>
+          <a href="/farms" class="view-farms-btn">View Farms</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <main class="container">
+      <!-- Other content can go here if needed -->
+    </main>
+
+    <div id="toast-container"></div>
+  </div>
+</body>
+</html>
